@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Faça seu pedido de gelo.">
+  <meta name="theme-color" content="#09090b">
+  <title>Fazer pedido — Gelo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/store.js" defer></script>
+</head>
+<body data-protected-page>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">❄</span> GELO</a>
+      <div class="nav-links nav-links-simple">
+        <a href="index.html#planos">Voltar aos preços</a>
+        <button class="text-button" type="button" data-logout>Sair</button>
+      </div>
+    </nav>
+  </header>
+  <main class="order-page">
+    <section class="order-card">
+      <a class="back-link" href="index.html#planos">← Voltar à loja</a>
+      <p class="eyebrow">Pedido de gelo</p>
+      <h1>Escolha sua opção</h1>
+      <p class="order-intro">Preencha os dados para preparar um e-mail de pedido. Revise e envie pelo seu aplicativo de e-mail.</p>
+      <form class="site-form" data-mailto-form data-subject="Pedido de gelo">
+        <label for="order-plan">Quantidade</label>
+        <select id="order-plan" name="Quantidade" required>
+          <option value="">Selecione uma opção</option>
+          <option value="5g de gelo / ice — R$ 750">5g de gelo / ice — R$ 750</option>
+          <option value="10g de gelo / ice — R$ 1.500">10g de gelo / ice — R$ 1.500</option>
+          <option value="Quantidade menor — combinar pelo PV">Quantidade menor — combinar pelo PV</option>
+        </select>
+        <label for="order-email">Seu e-mail para retorno</label>
+        <input id="order-email" name="E-mail de retorno" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+        <label for="order-notes">Observações <span>(opcional)</span></label>
+        <textarea id="order-notes" name="Observações" rows="4" placeholder="Inclua detalhes do pedido, se necessário."></textarea>
+        <button class="button button-primary button-full" type="submit">Preparar pedido por e-mail <span aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status" aria-live="polite">Seu aplicativo de e-mail será aberto com o pedido para hangloose2425@proton.me. O envio depende da sua confirmação.</p>
+      </form>
+      <p class="private-note order-private-note">Para quantidades menores, <strong>chame no PV.</strong></p>
+    </section>
+  </main>
+</body>
+</html>
